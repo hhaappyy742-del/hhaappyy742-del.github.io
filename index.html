@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Himanshu — VantaCuts</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#faf8f1;color:#302b24;font-family:'DM Sans',sans-serif}
+nav{height:75px;padding:0 8%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Playfair Display',serif;font-size:24px}
+.logo span{color:#b77d68}
+nav a{font-size:12px;color:#423b32;text-decoration:none;margin-left:22px}
+.hero{min-height:650px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:90px 20px 110px}
+.content{position:relative;z-index:2;max-width:430px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(34px,6vw,48px);font-weight:500;line-height:1.25}
+h1 span{color:#8c8980}
+.intro{font-family:'Playfair Display',serif;font-size:21px;color:#89867d;line-height:1.5;margin:12px 0 27px}
+.actions{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap}
+.btn{background:#30291f;color:white;padding:12px 22px;border-radius:30px;text-decoration:none;font-size:11px}
+.availability{font-size:10px;color:#827d72;text-align:left;line-height:1.7}
+.doodle{position:absolute;z-index:1;pointer-events:none}
+.left-art{left:3%;top:17%;width:30%;max-width:230px}
+.right-art{right:3%;top:17%;width:30%;max-width:230px}
+.bottom-art{position:absolute;bottom:8px;left:0;width:100%;height:115px}
+.line{position:absolute;bottom:0;left:0;width:100%;height:5px;background:#30291f;border-radius:50%}
+section{padding:90px 8%;text-align:center}
+section h2{font-family:'Playfair Display',serif;font-size:42px;font-weight:500;margin:14px 0 20px}
+.tag{font-size:10px;letter-spacing:3px;color:#ae7968}
+.description{max-width:570px;margin:auto;color:#817b70;font-size:14px;line-height:2}
+.services{background:#f0ede4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:17px;margin-top:38px;text-align:left}
+.card{padding:28px;background:#faf8f1;border:1px solid #e9e1d5;border-radius:5px}
+.card .symbol{font-size:28px}
+.card h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:500;margin:15px 0 8px}
+.card p{font-size:12px;line-height:1.8;color:#817b70}
+.project{padding:28px;background:#e9e4d9;min-height:145px;display:flex;flex-direction:column;justify-content:flex-end}
+.project:nth-child(2){background:#e6e9df}
+.project:nth-child(3){background:#efe1dc}
+.project h3{font-family:'Playfair Display',serif;font-size:22px}
+.project p{font-size:12px;color:#777;margin-top:7px}
+.contact{background:#f0ede4}
+footer{text-align:center;padding:25px;border-top:1px solid #e8dfd2;color:#827b70;font-size:11px}
+@media(max-width:600px){
+ nav{padding:0 5%}
+ nav a{font-size:10px;margin-left:9px}
+ .hero{min-height:610px}
+ .left-art{left:-5%;width:35%;top:15%}
+ .right-art{right:-5%;width:35%;top:15%}
+ .content{max-width:340px}
+ .intro{font-size:19px}
+ section{padding:70px 7%}
+ section h2{font-size:35px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">Vanta<span>Cuts.</span></div>
+ <div>
+  <a href="#about">ABOUT</a>
+  <a href="#services">SERVICES</a>
+  <a href="#work">WORK</a>
+ </div>
+</nav>
+
+<header class="hero">
+
+<!-- Left hand-drawn doodles -->
+<svg class="doodle left-art" viewBox="0 0 230 320" fill="none" stroke="#30291f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M24 62 Q8 39 30 34 Q45 14 58 35 Q83 21 85 46 Q108 65 79 76 Q57 83 48 70 Q28 88 24 62Z" fill="#faf8f1"/>
+ <path d="M28 124 Q42 96 61 116 Q83 104 85 128 Q105 151 78 158 Q54 170 42 150 Q16 157 28 124Z" fill="#b9d9e9"/>
+ <path d="M130 35 l9 20 20 9 -20 8 -9 21 -8 -21 -19 -8 19 -9Z"/>
+ <path d="M104 190 Q130 165 153 188 Q174 211 151 228 Q132 243 112 226 Q89 219 104 190Z" fill="#e8a18a"/>
+ <path d="M35 245 l8 15 16 3 -13 11 -2 16 -12 -11 -15 4 7 -15 -7 -14 17 2Z"/>
+ <path d="M170 110 Q188 90 200 111 Q218 126 199 142 Q181 156 170 139 Q153 128 170 110Z" fill="#dce5b5"/>
+ <path d="M20 192 Q49 175 74 184"/>
+ <circle cx="104" cy="78" r="4" fill="#30291f"/>
+ <circle cx="190" cy="180" r="4"/>
+ <path d="M90 273 q8 -15 15 0 q8 16 16 0"/>
+</svg>
+
+<!-- Right hand-drawn doodles -->
+<svg class="doodle right-art" viewBox="0 0 230 320" fill="none" stroke="#30291f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M30 55 Q47 23 69 43 Q88 60 105 39 Q130 17 148 48"/>
+ <path d="M56 100 l10 20 21 7 -20 8 -10 22 -9 -22 -20 -8 20 -7Z" fill="#e8d9a7"/>
+ <path d="M138 85 Q151 61 171 78 Q191 61 199 87 Q220 109 194 124 Q177 142 160 124 Q136 133 138 85Z" fill="#b9d9e9"/>
+ <path d="M155 176 l8 16 17 2 -13 12 -3 17 -12 -12 -16 4 8 -16 -8 -14 17 3Z" fill="#e9a18a"/>
+ <path d="M37 210 Q25 188 44 178 Q60 158 78 181 Q98 185 89 208 Q80 228 61 216 Q46 230 37 210Z"/>
+ <path d="M122 248 Q148 218 171 245 Q190 265 168 282 Q145 299 127 279 Q107 269 122 248Z" fill="#e8d9a7"/>
+ <circle cx="31" cy="151" r="4"/>
+ <circle cx="204" cy="160" r="4" fill="#30291f"/>
+ <path d="M100 26 q10 -15 20 0 q-8 18 -20 0Z" fill="#dce5b5"/>
+</svg>
+
+<div class="content">
+ <div class="tag">INDEPENDENT CREATIVE STUDIO</div>
+ <h1>Hello! I'm Himanshu,</h1>
+ <p class="intro">I create digital experiences through web design, video editing, visual stories & creative branding.</p>
+ <div class="actions">
+  <a class="btn" href="#contact">Let's create ↗</a>
+  <div class="availability">Available for creative projects<br>VantaCuts · Digital Studio</div>
+ </div>
+</div>
+
+<!-- Bottom cat doodle -->
+<svg class="bottom-art" viewBox="0 0 700 120" preserveAspectRatio="none" fill="none" stroke="#30291f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M0 109 Q130 107 250 110 T500 109 T700 108"/>
+ <path d="M110 101 Q92 72 112 65 L119 48 L132 61 Q150 53 160 68 L176 53 L182 77 Q197 102 166 105 Q141 112 126 96Z"/>
+ <path d="M120 81 q9 -7 15 0 M151 80 q8 -7 13 0 M135 89 q7 7 14 0"/>
+ <path d="M520 105 Q490 94 500 73 L515 43 Q529 34 541 48 L558 69 Q570 88 552 104Z"/>
+ <path d="M520 56 L512 34 L532 45 M545 53 L557 33 L562 59"/>
+ <rect x="500" y="70" width="45" height="29" rx="4" fill="#faf8f1"/>
+ <path d="M492 102 L554 102"/>
+ <circle cx="523" cy="83" r="3" fill="#30291f"/>
+</svg>
+<div class="line"></div>
+</header>
+
+<section id="about">
+ <div class="tag">A LITTLE ABOUT ME</div>
+ <h2>Curiosity meets creativity.</h2>
+ <p class="description">I'm Himanshu, the creator behind VantaCuts. I enjoy exploring design, digital creativity and visual storytelling. I'm always learning, experimenting and turning ideas into meaningful digital experiences.</p>
+</section>
+
+<section class="services" id="services">
+ <div class="tag">WHAT I DO</div>
+ <h2>My Creative Services</h2>
+ <p class="description">A collection of creative services for people and brands with ideas to share.</p>
+ <div class="grid">
+  <div class="card"><div class="symbol">✿</div><h3>Website Design</h3><p>Beautiful, responsive websites for personal brands and businesses.</p></div>
+  <div class="card"><div class="symbol">✧</div><h3>Video Editing</h3><p>Reels, short-form videos and creative visual storytelling.</p></div>
+  <div class="card"><div class="symbol">♡</div><h3>Thumbnail Design</h3><p>Creative thumbnails and eye-catching content covers.</p></div>
+  <div class="card"><div class="symbol">✳</div><h3>Graphic Design</h3><p>Digital posters, graphics and social media visuals.</p></div>
+  <div class="card"><div class="symbol">☁</div><h3>Social Media</h3><p>Content visuals and creative ideas for social platforms.</p></div>
+  <div class="card"><div class="symbol">❀</div><h3>Creative Branding</h3><p>Visual identities, logo concepts and brand aesthetics.</p></div>
+ </div>
+</section>
+
+<section id="work">
+ <div class="tag">A FEW THINGS I'M EXPLORING</div>
+ <h2>My Creative Playground</h2>
+ <p class="description">A growing collection of experiments and projects. Real client work and finished samples will be added here as I build my portfolio.</p>
+ <div class="grid">
+  <div class="project"><h3>Digital Spaces</h3><p>Website design concepts</p></div>
+  <div class="project"><h3>Visual Stories</h3><p>Video editing experiments</p></div>
+  <div class="project"><h3>Little Details</h3><p>Graphics and branding concepts</p></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="tag">SAY HELLO</div>
+ <h2>Have something in mind?</h2>
+ <p class="description">Let's talk about your next creative idea or project.</p>
+ <a class="btn" href="mailto:YOUR_EMAIL@example.com">Let's chat ↗</a>
+</section>
+
+<footer>VantaCuts · A little creativity goes a long way ✿</footer>
+</body>
+</html>
