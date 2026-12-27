@@ -10,50 +10,59 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:#faf8f1;color:#302b24;font-family:'DM Sans',sans-serif}
-nav{height:75px;padding:0 8%;display:flex;align-items:center;justify-content:space-between}
-.logo{font-family:'Playfair Display',serif;font-size:24px}
+nav{padding:20px 7%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.logo{font:24px 'Playfair Display',serif}
 .logo span{color:#b77d68}
-nav a{font-size:12px;color:#423b32;text-decoration:none;margin-left:22px}
-.hero{min-height:650px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:90px 20px 110px}
-.content{position:relative;z-index:2;max-width:430px}
-h1{font-family:'Playfair Display',serif;font-size:clamp(34px,6vw,48px);font-weight:500;line-height:1.25}
-h1 span{color:#8c8980}
-.intro{font-family:'Playfair Display',serif;font-size:21px;color:#89867d;line-height:1.5;margin:12px 0 27px}
-.actions{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap}
-.btn{background:#30291f;color:white;padding:12px 22px;border-radius:30px;text-decoration:none;font-size:11px}
-.availability{font-size:10px;color:#827d72;text-align:left;line-height:1.7}
-.doodle{position:absolute;z-index:1;pointer-events:none}
-.left-art{left:3%;top:17%;width:30%;max-width:230px}
-.right-art{right:3%;top:17%;width:30%;max-width:230px}
-.bottom-art{position:absolute;bottom:8px;left:0;width:100%;height:115px}
-.line{position:absolute;bottom:0;left:0;width:100%;height:5px;background:#30291f;border-radius:50%}
-section{padding:90px 8%;text-align:center}
-section h2{font-family:'Playfair Display',serif;font-size:42px;font-weight:500;margin:14px 0 20px}
+nav a{font-size:11px;color:#423b32;text-decoration:none;margin-left:15px}
+.hero{min-height:590px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:90px 20px}
+.content{position:relative;z-index:2;max-width:470px}
+h1{font:500 clamp(35px,6vw,50px) 'Playfair Display',serif;line-height:1.25}
+h1 span{color:#b77d68}
+.intro{font:20px/1.6 'Playfair Display',serif;color:#89867d;margin:15px 0 28px}
 .tag{font-size:10px;letter-spacing:3px;color:#ae7968}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border:1px solid #dfd2c4;border-radius:999px;background:#f5eee4;color:#514438;text-decoration:none;font-size:12px;transition:.3s}
+.pill:hover{background:#393128;color:white;transform:translateY(-3px)}
+.pill.dark{background:#30291f;color:white}
+.pill.dark:hover{background:#b77d68}
+.pill svg{width:17px;height:17px}
+.doodle{position:absolute;pointer-events:none}
+.left-art{left:3%;top:17%;width:25%;max-width:210px}
+.right-art{right:3%;top:17%;width:25%;max-width:210px}
+section{padding:85px 8%;text-align:center}
+section h2{font:500 40px 'Playfair Display',serif;margin:14px 0 20px}
 .description{max-width:570px;margin:auto;color:#817b70;font-size:14px;line-height:2}
-.services{background:#f0ede4}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:17px;margin-top:38px;text-align:left}
-.card{padding:28px;background:#faf8f1;border:1px solid #e9e1d5;border-radius:5px}
-.card .symbol{font-size:28px}
-.card h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:500;margin:15px 0 8px}
-.card p{font-size:12px;line-height:1.8;color:#817b70}
-.project{padding:28px;background:#e9e4d9;min-height:145px;display:flex;flex-direction:column;justify-content:flex-end}
+.services,.contact{background:#f0ede4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:17px;margin-top:35px;text-align:left}
+.card{padding:26px;background:#faf8f1;border:1px solid #e9e1d5;border-radius:12px}
+.symbol{font-size:28px}
+.card h3,.project h3{font:22px 'Playfair Display',serif;margin:13px 0 8px}
+.card p,.project p{font-size:12px;line-height:1.8;color:#817b70}
+.project{padding:28px;background:#e9e4d9;min-height:145px;border-radius:12px}
 .project:nth-child(2){background:#e6e9df}
 .project:nth-child(3){background:#efe1dc}
-.project h3{font-family:'Playfair Display',serif;font-size:22px}
-.project p{font-size:12px;color:#777;margin-top:7px}
-.contact{background:#f0ede4}
+.gallery-tools{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:28px auto}
+.search{display:flex;max-width:520px;margin:25px auto 0;gap:8px}
+.search input{min-width:0;flex:1;padding:14px 17px;border:1px solid #dfd2c4;border-radius:999px;background:#fffdf8;font:13px 'DM Sans'}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:30px}
+.photo{overflow:hidden;border-radius:14px;background:#eee6db;border:1px solid #e5d9cb}
+.photo img{width:100%;height:220px;object-fit:cover;display:block;transition:.4s}
+.photo:hover img{transform:scale(1.05)}
+.photo p{padding:12px;font:17px 'Playfair Display',serif}
+.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
 footer{text-align:center;padding:25px;border-top:1px solid #e8dfd2;color:#827b70;font-size:11px}
 @media(max-width:600px){
- nav{padding:0 5%}
- nav a{font-size:10px;margin-left:9px}
- .hero{min-height:610px}
- .left-art{left:-5%;width:35%;top:15%}
- .right-art{right:-5%;width:35%;top:15%}
- .content{max-width:340px}
- .intro{font-size:19px}
- section{padding:70px 7%}
- section h2{font-size:35px}
+ nav{justify-content:center}
+ nav div:last-child{width:100%;display:flex;justify-content:center;gap:13px}
+ nav a{margin:0}
+ .hero{min-height:570px}
+ .left-art{left:-8%;width:32%;top:10%}
+ .right-art{right:-8%;width:32%;top:10%}
+ section{padding:65px 6%}
+ section h2{font-size:34px}
+ .search{flex-direction:column}
+ .photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .photo img{height:170px}
 }
 </style>
 </head>
@@ -65,60 +74,33 @@ footer{text-align:center;padding:25px;border-top:1px solid #e8dfd2;color:#827b70
   <a href="#about">ABOUT</a>
   <a href="#services">SERVICES</a>
   <a href="#work">WORK</a>
+  <a href="#gallery">GALLERY</a>
+  <a href="#contact">CONTACT</a>
  </div>
 </nav>
 
 <header class="hero">
-
-<!-- Left hand-drawn doodles -->
-<svg class="doodle left-art" viewBox="0 0 230 320" fill="none" stroke="#30291f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
- <path d="M24 62 Q8 39 30 34 Q45 14 58 35 Q83 21 85 46 Q108 65 79 76 Q57 83 48 70 Q28 88 24 62Z" fill="#faf8f1"/>
- <path d="M28 124 Q42 96 61 116 Q83 104 85 128 Q105 151 78 158 Q54 170 42 150 Q16 157 28 124Z" fill="#b9d9e9"/>
- <path d="M130 35 l9 20 20 9 -20 8 -9 21 -8 -21 -19 -8 19 -9Z"/>
- <path d="M104 190 Q130 165 153 188 Q174 211 151 228 Q132 243 112 226 Q89 219 104 190Z" fill="#e8a18a"/>
- <path d="M35 245 l8 15 16 3 -13 11 -2 16 -12 -11 -15 4 7 -15 -7 -14 17 2Z"/>
- <path d="M170 110 Q188 90 200 111 Q218 126 199 142 Q181 156 170 139 Q153 128 170 110Z" fill="#dce5b5"/>
- <path d="M20 192 Q49 175 74 184"/>
- <circle cx="104" cy="78" r="4" fill="#30291f"/>
- <circle cx="190" cy="180" r="4"/>
- <path d="M90 273 q8 -15 15 0 q8 16 16 0"/>
+<svg class="doodle left-art" viewBox="0 0 180 250" fill="none" stroke="#30291f" stroke-width="2.5">
+ <path d="M25 50Q5 15 40 20Q65 0 75 35Q110 45 80 70Q50 90 25 50Z" fill="#b9d9e9"/>
+ <path d="M90 110Q110 75 130 105Q160 125 130 150Q100 170 90 140Z" fill="#e8a18a"/>
+ <path d="M35 170l10 20 20 5-17 10-5 20-12-17-20-2 15-15Z"/>
+ <path d="M120 30l8 16 17 5-17 7-8 18-8-18-17-7 17-5Z" fill="#e8d9a7"/>
 </svg>
-
-<!-- Right hand-drawn doodles -->
-<svg class="doodle right-art" viewBox="0 0 230 320" fill="none" stroke="#30291f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
- <path d="M30 55 Q47 23 69 43 Q88 60 105 39 Q130 17 148 48"/>
- <path d="M56 100 l10 20 21 7 -20 8 -10 22 -9 -22 -20 -8 20 -7Z" fill="#e8d9a7"/>
- <path d="M138 85 Q151 61 171 78 Q191 61 199 87 Q220 109 194 124 Q177 142 160 124 Q136 133 138 85Z" fill="#b9d9e9"/>
- <path d="M155 176 l8 16 17 2 -13 12 -3 17 -12 -12 -16 4 8 -16 -8 -14 17 3Z" fill="#e9a18a"/>
- <path d="M37 210 Q25 188 44 178 Q60 158 78 181 Q98 185 89 208 Q80 228 61 216 Q46 230 37 210Z"/>
- <path d="M122 248 Q148 218 171 245 Q190 265 168 282 Q145 299 127 279 Q107 269 122 248Z" fill="#e8d9a7"/>
- <circle cx="31" cy="151" r="4"/>
- <circle cx="204" cy="160" r="4" fill="#30291f"/>
- <path d="M100 26 q10 -15 20 0 q-8 18 -20 0Z" fill="#dce5b5"/>
+<svg class="doodle right-art" viewBox="0 0 180 250" fill="none" stroke="#30291f" stroke-width="2.5">
+ <path d="M30 60Q50 20 75 50Q100 70 130 40" />
+ <path d="M45 110Q60 80 85 105Q110 130 80 150Q50 165 45 110Z" fill="#dce5b5"/>
+ <path d="M115 160l10 20 20 5-17 10-5 20-12-17-20-2 15-15Z" fill="#e8a18a"/>
+ <circle cx="35" cy="190" r="5"/>
 </svg>
-
 <div class="content">
  <div class="tag">INDEPENDENT CREATIVE STUDIO</div>
- <h1>Hello! I'm Himanshu,</h1>
+ <h1>Hello! I'm <span>Himanshu,</span></h1>
  <p class="intro">I create digital experiences through web design, video editing, visual stories & creative branding.</p>
  <div class="actions">
-  <a class="btn" href="#contact">Let's create ↗</a>
-  <div class="availability">Available for creative projects<br>VantaCuts · Digital Studio</div>
+  <a class="pill dark" href="#contact">Let's create ↗</a>
+  <a class="pill" href="#work">Explore my work ↓</a>
  </div>
 </div>
-
-<!-- Bottom cat doodle -->
-<svg class="bottom-art" viewBox="0 0 700 120" preserveAspectRatio="none" fill="none" stroke="#30291f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
- <path d="M0 109 Q130 107 250 110 T500 109 T700 108"/>
- <path d="M110 101 Q92 72 112 65 L119 48 L132 61 Q150 53 160 68 L176 53 L182 77 Q197 102 166 105 Q141 112 126 96Z"/>
- <path d="M120 81 q9 -7 15 0 M151 80 q8 -7 13 0 M135 89 q7 7 14 0"/>
- <path d="M520 105 Q490 94 500 73 L515 43 Q529 34 541 48 L558 69 Q570 88 552 104Z"/>
- <path d="M520 56 L512 34 L532 45 M545 53 L557 33 L562 59"/>
- <rect x="500" y="70" width="45" height="29" rx="4" fill="#faf8f1"/>
- <path d="M492 102 L554 102"/>
- <circle cx="523" cy="83" r="3" fill="#30291f"/>
-</svg>
-<div class="line"></div>
 </header>
 
 <section id="about">
@@ -130,11 +112,11 @@ footer{text-align:center;padding:25px;border-top:1px solid #e8dfd2;color:#827b70
 <section class="services" id="services">
  <div class="tag">WHAT I DO</div>
  <h2>My Creative Services</h2>
- <p class="description">A collection of creative services for people and brands with ideas to share.</p>
+ <p class="description">Creative services for people and brands with ideas to share.</p>
  <div class="grid">
   <div class="card"><div class="symbol">✿</div><h3>Website Design</h3><p>Beautiful, responsive websites for personal brands and businesses.</p></div>
-  <div class="card"><div class="symbol">✧</div><h3>Video Editing</h3><p>Reels, short-form videos and creative visual storytelling.</p></div>
-  <div class="card"><div class="symbol">♡</div><h3>Thumbnail Design</h3><p>Creative thumbnails and eye-catching content covers.</p></div>
+  <div class="card"><div class="symbol">✧</div><h3>Video Editing</h3><p>Reels, short-form videos and visual storytelling.</p></div>
+  <div class="card"><div class="symbol">♡</div><h3>Thumbnail Design</h3><p>Creative thumbnails and eye-catching covers.</p></div>
   <div class="card"><div class="symbol">✳</div><h3>Graphic Design</h3><p>Digital posters, graphics and social media visuals.</p></div>
   <div class="card"><div class="symbol">☁</div><h3>Social Media</h3><p>Content visuals and creative ideas for social platforms.</p></div>
   <div class="card"><div class="symbol">❀</div><h3>Creative Branding</h3><p>Visual identities, logo concepts and brand aesthetics.</p></div>
@@ -144,7 +126,7 @@ footer{text-align:center;padding:25px;border-top:1px solid #e8dfd2;color:#827b70
 <section id="work">
  <div class="tag">A FEW THINGS I'M EXPLORING</div>
  <h2>My Creative Playground</h2>
- <p class="description">A growing collection of experiments and projects. Real client work and finished samples will be added here as I build my portfolio.</p>
+ <p class="description">A growing collection of experiments and projects. More work will be added as I build my portfolio.</p>
  <div class="grid">
   <div class="project"><h3>Digital Spaces</h3><p>Website design concepts</p></div>
   <div class="project"><h3>Visual Stories</h3><p>Video editing experiments</p></div>
@@ -152,11 +134,64 @@ footer{text-align:center;padding:25px;border-top:1px solid #e8dfd2;color:#827b70
  </div>
 </section>
 
+<section id="gallery" class="services">
+ <div class="tag">VISUAL INSPIRATION</div>
+ <h2>My Moodboard Gallery</h2>
+ <p class="description">A little collection of things that inspire my creativity.</p>
+
+ <form class="search" action="https://www.google.com/search" method="GET" target="_blank">
+  <input type="hidden" name="tbm" value="isch">
+  <input type="search" name="q" placeholder="Search photos, art, cars, flowers...">
+  <button class="pill dark" type="submit">⌕ Search images</button>
+ </form>
+
+ <div class="gallery-tools">
+  <a class="pill" target="_blank" href="https://www.google.com/search?tbm=isch&q=flower+aesthetic">❀ Flowers</a>
+  <a class="pill" target="_blank" href="https://www.google.com/search?tbm=isch&q=classic+cars">⌁ Cars</a>
+  <a class="pill" target="_blank" href="https://www.google.com/search?tbm=isch&q=architecture+photography">⌂ Architecture</a>
+  <a class="pill" target="_blank" href="https://www.google.com/search?tbm=isch&q=illustration+art">✧ Illustrations</a>
+  <a class="pill" target="_blank" href="https://www.google.com/search?tbm=isch&q=graphic+design+inspiration">✳ Graphic design</a>
+ </div>
+
+ <div class="photos">
+  <a class="photo" target="_blank" href="https://www.google.com/search?tbm=isch&q=aesthetic+flowers" style="text-decoration:none;color:inherit">
+   <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600" alt="Flowers"><p>Flower stories ✿</p>
+  </a>
+  <a class="photo" target="_blank" href="https://www.google.com/search?tbm=isch&q=classic+car+photography" style="text-decoration:none;color:inherit">
+   <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600" alt="Car"><p>Classic machines</p>
+  </a>
+  <a class="photo" target="_blank" href="https://www.google.com/search?tbm=isch&q=architecture+details" style="text-decoration:none;color:inherit">
+   <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600" alt="Architecture"><p>Architecture</p>
+  </a>
+  <a class="photo" target="_blank" href="https://www.google.com/search?tbm=isch&q=creative+art+illustration" style="text-decoration:none;color:inherit">
+   <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600" alt="Art"><p>Creative art</p>
+  </a>
+  <a class="photo" target="_blank" href="https://www.google.com/search?tbm=isch&q=nature+photography" style="text-decoration:none;color:inherit">
+   <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" alt="Nature"><p>Nature moods</p>
+  </a>
+  <a class="photo" target="_blank" href="https://www.google.com/search?tbm=isch&q=interior+design+aesthetic" style="text-decoration:none;color:inherit">
+   <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600" alt="Interior"><p>Interior details</p>
+  </a>
+ </div>
+ <p class="description" style="margin-top:25px;font-size:11px">Explore more inspiration using the Google Images search above.</p>
+</section>
+
 <section class="contact" id="contact">
  <div class="tag">SAY HELLO</div>
  <h2>Have something in mind?</h2>
  <p class="description">Let's talk about your next creative idea or project.</p>
- <a class="btn" href="mailto:YOUR_EMAIL@example.com">Let's chat ↗</a>
+ <div class="contact-links">
+  <a class="pill dark" href="https://www.instagram.com/himanshu.vellum/" target="_blank">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+   Instagram
+  </a>
+  <!-- Replace the link below with a guardian-approved public WhatsApp business number when available -->
+  <a class="pill" href="https://wa.me/" target="_blank">
+   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 3.9A11.8 11.8 0 0 0 1.5 18.1L0 24l6-1.6A12 12 0 0 0 12 24h.1A12 12 0 0 0 20 3.9ZM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6 1 1-3.5-.3-.5a9.8 9.8 0 1 1 8.3 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.4 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4a11 11 0 0 0 4.2 3.8c.6.3 1.1.5 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4s-.3-.2-.6-.4Z"/></svg>
+   WhatsApp
+  </a>
+  <a class="pill" href="mailto:YOUR_EMAIL@example.com">✉ Email</a>
+ </div>
 </section>
 
 <footer>VantaCuts · A little creativity goes a long way ✿</footer>
